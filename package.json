@@ -1,0 +1,28 @@
+{
+  "name": "crud--sql",
+  "version": "1.0.0",
+  "description": "Basic Node.js MySQL CRUD API using MVC pattern",
+  "main": "server.js",
+  "scripts": {
+    "init-db": "node initDb.js",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mysql",
+    "mvc",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
